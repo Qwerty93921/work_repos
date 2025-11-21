@@ -1,0 +1,26 @@
+# .env файл нужно добавить потому что там пароль от БД, название БД и тд
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# .env содержит пароли
+.env
+
+# Python files
+
+Abstract.py
+child_class.py
+classes.py
+Incapsulation.py
+main.py
+polymorph.py
+
+# Another dockerfiles
+
+docker_files/
+.docker_files/
+
+alembic/
+.alembic/

@@ -1,0 +1,453 @@
+.large-border {
+    border: 1px solid black;
+    height: 100vh;
+    width: 100vw;
+    /* background-color: rgb(7, 57, 114); */
+    background-color: teal;
+
+    /* background-color: var(--main-color); */
+    /* использование переменной через var(--название переменной) */
+
+    /* background: linear-gradient(to bottom, blue, purple); */
+}
+
+.create-border-main {
+    border: 1px solid ;
+    margin-top: 20px;
+    margin-left: 20px;
+    height: 30%;
+    width: 30%;
+    background-color: rgb(3, 113, 240);
+    /* flex-direction: column; */
+}
+
+.create-border-top {
+    border: 1px solid black;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: large;
+    background: linear-gradient(to bottom, purple, blue);
+    flex-direction: column;
+}
+
+.create-border-top-2 {
+    border: 1px solid white;
+    height: 30%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: large;
+    background: linear-gradient(to bottom, purple, blue);
+    cursor: pointer;
+    transition: background 0.3s ease;
+    /* trasition - связано с анимацией */
+    /* transition: это свойство для создания плавного перехода между состояниями (например, между состоянием нормального фона и фоном при :hover). 
+    background - значит будет применяться к фону элемента
+    0.3s - длительность перехода от ПЕРВОГО СОСТОЯНИЯ ко ВТОРОМУ
+    ease — это тайминг-функция, которая также делает переход плавным. В данном случае:
+    ease делает так, чтобы начало перехода было медленным, а в конце он ускоряется.
+    */
+}
+
+.create-border-top-2:hover {
+    /* background: rgb(32, 196, 10); */
+    /* color: black; */
+    animation: Gradient-change 3s ease-in-out infinite;
+    /* animation: название анимации от keyframes, длительность всей анимации(3 сек), 
+    ease-in — анимация начинается медленно
+    ease-out — анимация заканчивается медленно
+    infinite - бесконечно повторяется анимация
+    */
+}
+
+/* создание анимации, название любое */
+@keyframes Gradient-change {
+    0% {
+        background: linear-gradient(to bottom, gold, yellowgreen);
+    }
+    50% {
+        background: linear-gradient(to bottom, blue, purple);
+    }
+    100% {
+        background: linear-gradient(to bottom, purple, gold);
+    }
+}
+
+.create-button {
+    color: black;
+}
+
+.create-button:hover {
+    background: green;
+    color: black;
+}
+
+.create-border-bottom {
+    border: 1px solid none;
+    height: 70%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 30px; */
+    background-color: cadetblue;
+}
+
+.long-border-bottom {
+    border: 1px solid black;
+    width: 95%;
+    height: 40%;
+    background-color: blue;
+    margin-top: 100px;
+    /* margin-top: 150 default */
+    margin-left: 20px;
+}
+
+.long-border-line {
+    border: 1px solid white;
+    height: 10%;
+    width: 100%;
+    color: white;
+    /* display: flex;
+    align-items: center; */
+    margin-top: 30px;
+    margin-bottom: 30px;
+    /* padding-left: 20px;
+    padding-top: 20px; */
+    font-size: large;
+    /* z-index: 1; */
+    /* background: linear-gradient(to bottom, blue, purple); */
+    background: inherit;
+    line-height: 35px;
+}
+
+.button-img {
+    border: 1px solid white;
+    height: 100%;
+    width: 100%;
+    background-color: greenyellow;
+    /* z-index: 2; */
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    background: url('/static/img/cross-1.webp');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    /* Картинка сжимается, но сохраняется полностью ее видимость */
+    /* cursor: pointer; */
+}
+
+.button-img:hover {
+    background-color: red;
+}
+
+.button-add {
+    border: 1px solid white;
+    height: 20%;
+    width: 15%;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.textarea-class {
+    width: 100%;
+    font-size: larger;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.button-img-clone {
+    border: 1px solid white;
+    height: 100%;
+    width: 10%;
+    background-color: rebeccapurple;
+    /* z-index: 2; */
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* font-size: larger; */
+    /* background: url('/static/img/cross-1.webp'); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.change-button {
+    border: 1px solid white;
+    height: 100%;
+    width: 100%;
+    /* z-index: 2; */
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    background: url('/static/img/pencil.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    /* Картинка сжимается, но сохраняется полностью ее видимость */
+    /* cursor: pointer; */
+}
+
+.change-button:hover {
+    background-color: goldenrod;
+}
+
+.textarea-hidden {
+    display: none;
+    font-size: larger;
+}
+
+/* Тильда(~) вместо (+) выбирает все следующие классы вместо ТОЛЬКО 1 СЛЕДУЮЩЕГО, если + тогда ТОЛЬКО 1 КЛАСС добавляется */
+
+#toggle:checked ~ .textarea-hidden {
+    display: block;
+}
+
+.tick-img-hidden {
+    /* border: 1px solid white;
+    height: 100%;
+    width: 100%; */
+    display: none;
+    background: url('/static/img/tick-icon.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-bottom: 0px;
+    z-index: 2;
+}
+
+#toggle:checked ~ .tick-img-hidden {
+    display: block;
+}
+
+.white-text {
+    color: white;
+    margin-left: 15px;
+    text-shadow: 50px 50px 30px white;
+    /* Смещение по оси X, Y, радиус размытия, цвет тени(3 значения, минимум 2, цвет обязательный) */
+}
+
+/* Выделение текста меняет цвет и задний фон выделения */
+::selection {
+    background-color: blueviolet;
+    color: white;
+}
+
+.mid-register {
+    border: 1px solid white;
+    height: 100%;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, blue, purple);
+}
+
+.white {
+    color: white;
+}
+
+:link:hover {
+    color: white;
+}
+
+.long-border-top {
+    display: flex;
+    /* justify-content: space-between; */
+    border: 1px solid white;
+    height: 10%;
+    width: 100%;
+    background-color: blue;
+}
+
+.top-button {
+    border: 1px solid white;
+    height: 100%;
+    width: 40%;
+    background-color: cornflowerblue;
+    font-size: larger;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* float: right; */
+}
+
+.top-button:hover {
+    /* background-color: rgb(149, 238, 16); */
+    background-color: white;
+    color: black;
+}
+
+.profile-logo {
+    border: 1px solid white;
+    height: 100%;
+    width: 10%;
+    background-size: contain;
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    background-image: url('/static/img/profile_icon.jpg');
+}
+
+.right-buttons {
+    border: 1px solid white;
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: space-around;
+    margin-left: auto; /* Сдвигаем в правую часть */
+    /* auto на одном из отступов в контексте flexbox означает "займись всем доступным пространством". */
+    /* background-color: pink; */
+}
+
+.top-button-2 {
+    border: 1px solid white;
+    height: 100%;
+    width: 10%;
+    background-color: cornflowerblue;
+    font-size: larger;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+}
+
+.top-button-2:hover {
+    background-color: white;
+    color: black;
+}
+
+.profile-logo-container {
+    border: 1px solid white;
+    height: 100%;
+    width: 20%;
+    margin-right: auto;
+}
+
+.margin-top-class {
+    margin-top: 10px;
+}
+
+.image-class-template {
+    border: 1px solid black;
+    height: 100px;
+    width: 100px;
+    background-image: url('/static/img/image.img');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.gradient-class{
+    border: 1px solid black;
+    height: 533px;
+    width: 233px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom, blue, purple);
+    background-color: cyan;
+}
+
+/* :root — это псевдокласс, который означает корневой элемент (html). 
+Объявление переменных в :root делает их доступными во всём документе. */
+
+/* :root делает переменную ГЛОБАЛЬНОЙ чтобы к ней можно было обратиться из любого класса,
+если создать переменную ВНУТРИ КЛАССА обычного, тогда она будет доступна ТОЛЬКО ВНУТРИ ЭТОГО КЛАССА
+*/
+
+:root {
+    /* var = varialble = переменная */
+    --purple-var: purple;
+    --gradient-var: linear-gradient(to bottom, blue, purple);
+    --bg-image: url('image.img');
+    --variable_1: rgb(26, 26, 185);
+
+    /* правил на название переменной нет */
+    /* в другом классе чтобы обратиться к переменной писать это: 
+    background-color: var(--название переменной);
+    */
+}
+
+/* --bg: url('a.jpg');
+background-image: var(--bg); */
+
+/* :root {
+  --bg-gradient: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+
+.header {
+  background-image: var(--bg-gradient);
+} */
+
+.gradient-hv:hover {
+    background: linear-gradient(to bottom, blue, purple);
+    background: url('some_image.img');
+}
+
+.absolute-class {
+    position: absolute;
+    /* при fixed свойстве опускается ниже чем при absolute */
+    /* fixed привязан к окну браузера, absolute привязан к род классу с position */
+    /* fixed НЕ СКРОЛЛИТСЯ и остается на том же месте экрана */
+    /* absolute СКРОЛЛИТСЯ и остается на своем месте страницы */
+    top: 200px;
+    border: 1px solid black;
+    height: 50px;
+    width: 100vw;
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.all-position-class {
+    position: static; 
+    /* базовое значение */
+
+    position: fixed;
+    /* при прокрутке остается на своем месте экрана */
+
+    position: inherit;
+    /* наследование от родительского класса */
+
+    position: absolute;
+    /* привязан к родительскому классу и при прокрутке остается на своем месте страницы */
+
+    position: sticky;
+    /* временно меняет положение на странице при прокрутке, затем остается на своем месте страницы */
+
+    position: relative;
+    /* находится относительно род элемента и остается на своем месте экрана*/
+}
+
+.flex-class {
+    display: flex;
+    justify-content: center;
+    justify-content: flex-start;
+    justify-content: flex-end;
+    justify-content: space-between;
+    justify-content: space-around;
+    justify-content: space-evenly;
+    /* горизонтально */
+
+    align-items: center;
+    align-items: flex-start;
+    align-items: flex-end;
+    /* вертикально */
+}

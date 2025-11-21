@@ -1,0 +1,39 @@
+services:
+  web:
+    build: .
+    # command: python manage.py runserver 0.0.0.0:8000
+    # 1 из 2 либо command запускает runserver либо в Dockerfile ENTRYPOINT(или CMD)
+    working_dir: /app
+    # volume находу меняет внутри контейнера и берет что то снаружи
+    # вся папка . копируется в папку app в контейнере и находу меняет все что внутри контейнера(чтобы не собирать его снова)
+    volumes:
+      - ./:/app
+    # порт ЛЕВЫЙ локальный и ПРАВЫй в контейнере(по умолчанию django порт 127.0.0.1:8000)
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.docker
+    depends_on:
+      - db
+    # сеть нужна чтобы сервисы видели друг друга
+    networks:
+      - app-network
+
+  db:
+    image: postgres:14
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - app-network
+
+volumes:
+  postgres_data:
+
+networks:
+  app-network:

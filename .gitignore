@@ -1,0 +1,11 @@
+venv/
+.venv/
+
+venv
+
+docker_files/
+.docker_files/
+
+docker_files
+
+.env

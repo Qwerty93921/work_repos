@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Profile</title>
+    <link rel="stylesheet" href="{% static '/css/style.css' %}">
+</head>
+<body>
+    <div class="large-border">
+
+<!-- 123@mail.ru
+     12345
+     account      -->
+
+            <div class="long-border-top">
+                <div class="profile-logo"></div>
+                <div class="right-buttons">
+                {% if user.is_authenticated %}
+                <div class="top-button">Welcome, {{ user.username }}</div>
+                <a href="{% url 'logout' %}" class="top-button">Logout</a>
+                {% else %}
+                <a href="{% url 'login' %}" class="top-button">Login</a>
+                {% endif %}
+                </div>
+            </div>
+
+    </div>
+
+</body>
+</html>
